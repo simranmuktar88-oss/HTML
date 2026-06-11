@@ -1,0 +1,46 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.title{
+    text-align: center;
+
+}
+
+.intro{
+    text-align: center;
+    width: 70%;
+    margin: auto;
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    gap: 50px;
+    margin-top: 40px;
+}
+
+.left{
+    flex: 1;
+
+}
+
+.left img{
+    width: 300px;
+    height: auto;
+    display: block;
+}
+
+.right{
+    flex: 2;
+    padding-left: 30px;
+}
+
+.service{
+    margin-bottom: 20px;
+}
+
+.service h2{
+    margin-bottom: 5px;
+}
